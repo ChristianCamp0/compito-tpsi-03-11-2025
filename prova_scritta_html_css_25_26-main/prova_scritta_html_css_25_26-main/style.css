@@ -1,0 +1,90 @@
+html, body {
+    padding: 0;
+    border: 0;
+    margin: 0;
+    font-size: 100%;
+    font: inherit;
+}
+
+body {
+    font-family: verdana, arial, helvetica, sans-serif;
+}
+
+a{
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    
+}
+
+.nav{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #FFD700;
+    padding-top: 2px;
+    padding: 2px 2px 2px 0px;
+    border: 1px;
+    border-color: #e7e7e7;
+}
+ul li{
+    display: inline;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+div.main{
+    text-align: center;
+    width: 900px;
+    margin: 10px 10px 10px 10px;
+    padding-left: auto;
+    padding-right: auto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: start;
+}
+
+.footer img{
+    width: 50px;
+    background-color: #FFD700;
+    text-align: center;
+    position:absolute;
+
+    
+}
+
+.cv img{
+    width: 60px;
+    padding-right: 10px;
+    float: left;
+
+}
+.me text{
+    text-align: left;
+    padding-left: 10px;
+}
+
+.me img{
+    display: inline;
+    float: left;
+}
+
+.cv ul{
+    padding-left: 0px;
+}
+
+.courses img{
+    width: 170px;
+    height: 210px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    float: left;
+}
+
+.courses li{
+    width: 900px;
+    height: 210px;
+    text-align: justify;
+}
